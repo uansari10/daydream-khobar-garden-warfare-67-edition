@@ -1,0 +1,42 @@
+[gd_scene load_steps=3 format=3 uid="uid://cxg2k3itjkti2"]
+
+[ext_resource type="Script" uid="uid://d05ykldm47f4j" path="res://archetype_select.gd" id="1_j5s6n"]
+[ext_resource type="Texture2D" uid="uid://c7yphsjv3hwj5" path="res://archetypes.jpeg" id="2_crhis"]
+
+[node name="main" type="Node2D"]
+script = ExtResource("1_j5s6n")
+
+[node name="BerserkerButton" type="Button" parent="."]
+offset_left = 144.0
+offset_top = 104.0
+offset_right = 448.0
+offset_bottom = 288.0
+text = "Berserker"
+
+[node name="TankButton" type="Button" parent="."]
+offset_left = 648.0
+offset_top = 104.0
+offset_right = 952.0
+offset_bottom = 288.0
+text = "Tank"
+
+[node name="ScoutButton" type="Button" parent="."]
+offset_left = 712.0
+offset_top = 384.0
+offset_right = 1016.0
+offset_bottom = 568.0
+text = "Rogue"
+
+[node name="LancerButton" type="Button" parent="."]
+offset_left = 112.0
+offset_top = 400.0
+offset_right = 416.0
+offset_bottom = 584.0
+text = "Lancer"
+
+[node name="Archetypes" type="Sprite2D" parent="."]
+position = Vector2(563.99994, 312.00003)
+scale = Vector2(0.57142854, 0.3664804)
+texture = ExtResource("2_crhis")
+
+[connection signal="pressed" from="BerserkerButton" to="." method="_on_berserker_button_pressed"]

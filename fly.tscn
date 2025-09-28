@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=3 uid="uid://eh3lnu5uu32u"]
+
+[ext_resource type="Texture2D" uid="uid://b2y5n4qgrpe0" path="res://fly_1-removebg-preview.png" id="1_qarim"]
+[ext_resource type="Texture2D" uid="uid://dadoickhgoce2" path="res://fly_2-removebg-preview.png" id="2_7c42i"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_aqk2v"]
+radius = 136.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_036b0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_qarim")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_7c42i")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="CharacterBody2D" type="CharacterBody2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(80, -56)
+shape = SubResource("CircleShape2D_aqk2v")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_036b0")
+animation = &"idle"
+frame_progress = 0.23212688

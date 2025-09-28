@@ -1,0 +1,35 @@
+[gd_scene load_steps=4 format=3 uid="uid://bl3poq2na5mq3"]
+
+[ext_resource type="Script" uid="uid://76ofe2eo1idk" path="res://play.gd" id="1_v7870"]
+[ext_resource type="Script" uid="uid://ck8tue68d55hi" path="res://quit.gd" id="2_wu83q"]
+[ext_resource type="Texture2D" uid="uid://dh8t3aiq1khrw" path="res://intro updated.jpeg" id="3_wu83q"]
+
+[node name="main" type="Node2D"]
+
+[node name="play" type="Button" parent="."]
+offset_left = 336.0
+offset_top = 208.0
+offset_right = 936.0
+offset_bottom = 360.0
+text = "Start"
+script = ExtResource("1_v7870")
+
+[node name="quit" type="Button" parent="."]
+offset_left = 336.0
+offset_top = 424.0
+offset_right = 984.0
+offset_bottom = 568.0
+text = "Quit"
+script = ExtResource("2_wu83q")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="IntroUpdated" type="Sprite2D" parent="."]
+position = Vector2(576, 360.00003)
+scale = Vector2(0.7659017, 0.48931196)
+texture = ExtResource("3_wu83q")
+
+[connection signal="pressed" from="play" to="play" method="_on_pressed"]
+[connection signal="pressed" from="quit" to="quit" method="_on_pressed"]

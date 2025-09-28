@@ -1,0 +1,26 @@
+[gd_scene load_steps=3 format=3 uid="uid://dxtawr778nptj"]
+
+[ext_resource type="Script" uid="uid://c3kjv0vnl0x0g" path="res://character_select.gd" id="1_3is0v"]
+[ext_resource type="Texture2D" uid="uid://604jpwvqlfpp" path="res://character.jpeg" id="2_yv5k0"]
+
+[node name="main" type="Node2D"]
+script = ExtResource("1_3is0v")
+
+[node name="Rose" type="Button" parent="."]
+offset_left = 400.0
+offset_top = 232.0
+offset_right = 776.0
+offset_bottom = 576.0
+text = "Rose"
+
+[node name="Character" type="Sprite2D" parent="."]
+position = Vector2(576, 320.00006)
+scale = Vector2(0.6417323, 0.35206813)
+texture = ExtResource("2_yv5k0")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+offset_left = 264.0
+offset_top = 64.0
+offset_right = 856.0
+offset_bottom = 184.0
+text = "Character Select"
